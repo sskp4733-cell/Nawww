@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Special One</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #ffebee;
+            text-align: center;
+            color: #d32f2f;
+        }
+        header {
+            padding: 50px 20px;
+            background: white;
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        p { font-size: 1.2rem; color: #555; }
+        
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        .photo-card {
+            background: white;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 90%;
+            max-width: 400px;
+        }
+        .photo-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .caption {
+            margin-top: 10px;
+            font-style: italic;
+            font-weight: bold;
+        }
+        
+        .proposal-section {
+            padding: 60px 20px;
+            background: #f06292;
+            color: white;
+            margin-top: 30px;
+        }
+        .heart {
+            font-size: 50px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        .btn {
+            background: white;
+            color: #f06292;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>To My Everything ❤️</h1>
+        <p>မင်းနဲ့တွေ့ရတာ ငါ့ဘဝရဲ့ အလှပဆုံး ဆုလာဘ်တစ်ခုပါပဲ...</p>
+    </header>
+
+    <div class="gallery">
+        <div class="photo-card">
+            <img src="photo1.jpg" alt="Our Moment">
+            <p class="caption">"မင်းရဲ့ အပြုံးလေးတွေက ငါ့ကမ္ဘာကို လင်းထိန်စေတယ်"</p>
+        </div>
+        
+        <div class="photo-card">
+            <img src="photo2.jpg" alt="Our Moment">
+            <p class="caption">"ဘယ်လို အခြေအနေမျိုးမှာမဆို မင်းလက်ကို မြဲမြဲဆုပ်ကိုင်ထားချင်တယ်"</p>
+        </div>
+        
+        <div class="photo-card">
+            <img src="photo3.jpg" alt="Our Moment">
+            <p class="caption">"ငါ့ရဲ့ အနာဂတ်မှာ မင်းတစ်ယောက်တည်းပဲ ရှိနေပေးပါ"</p>
+        </div>
+    </div>
+
+    <div class="proposal-section">
+        <div class="heart">❤️</div>
+        <h2>Will You Be Mine Forever?</h2>
+        <p>ငါ့ဘဝရဲ့ နောက်ဆုံးအချိန်ထိ မင်းနဲ့အတူ လက်တွဲသွားချင်လို့ပါ...</p>
+        <button class="btn" onclick="alert('I Love You Too! ❤️')">Yes, I Will!</button>
+    </div>
+
+    <footer style="padding: 30px; font-size: 0.9rem; color: #888;">
+        Created with Love @ 2026
+    </footer>
+
+</body>
+</html>
